@@ -1,0 +1,17 @@
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+}
+
+/* Плавный скролл при переходе по якорям */
+html { 
+    scroll-behavior: smooth; 
+}
+
+/* Отступ для якорных секций, чтобы не прятались под шапку */
+section[id], div[id] {
+    scroll-margin-top: 5rem;
+}
